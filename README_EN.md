@@ -1,343 +1,316 @@
 # Bosatsu Model
 
-## A Working Hypothesis of Human Cognition as a Dynamic Balance Feedback System
+A Working Hypothesis for Human Cognition, Adaptation, Metacognition, and Cognitive Architecture
 
-Bosatsu Model is an observation-based working hypothesis for understanding human cognition, emotion, learning, adaptation, identity, and intelligent behavior.
+## Overview
 
-The model proposes that humans are not primarily prediction-driven systems.
+Bosatsu Model is a cognitive architecture hypothesis developed through observation, introspection, meditation, recursive analysis, and AI-assisted refinement.
 
-Instead, humans are dynamic feedback systems in which countless internal balances continuously fluctuate and interact.
+The model attempts to explain how humans:
 
-Attention, perception, emotion, thought, learning, and action emerge through the interaction of:
+- Learn
+- Adapt
+- Construct identity
+- Develop world models
+- Experience emotion
+- Allocate attention and effort
+- Form self-narratives
+- Develop wisdom and compassion
+- Perform metacognition
 
-- Neural Circuit Networks
+using a small number of interconnected concepts.
+
+Bosatsu Model is not an established scientific theory.
+It is a working hypothesis intended for discussion, experimentation, implementation, simulation, validation, and refinement.
+
+---
+
+## Core Architecture
+
+The current model proposes the following core structure:
+
+Tenbin (Degree of Concern)
+
+↓
+
+Evaluation
+
+↓
+
+Activity Allocation
+
+↓
+
+Thought / Emotion / Learning / Action
+
+↓
+
+Feedback
+
+↓
+
+Tenbin Update
+
+Cognition emerges from continuous feedback-loop processing rather than prediction alone.
+
+---
+
+## Core Components
+
+### 1. Neural Circuits
+
+Neural circuits are patterns formed through experience, learning, repetition, and feedback.
+
+They provide the possible pathways through which cognition, emotion, learning, and behavior emerge.
+
+---
+
+### 2. Tenbin
+
+Tenbin represents the degree to which something becomes a concern.
+
+A Tenbin acts as a filter.
+
+When active, related information becomes more noticeable in perception, memory, language, and thought.
+
+Tenbin may:
+
+- Strengthen
+- Weaken
+- Split into smaller Tenbin
+- Disappear
+- Generate new Tenbin
+
+through feedback-loop processing.
+
+---
+
+### 3. Evaluation
+
+Evaluation is the process by which neural circuits labeled as:
+
 - Life Maintenance
 - Ego
 - Consciousness
-- Countless Balances
-- Activity Allocation
-- Feedback Loops
 
-Bosatsu Model is not an established scientific theory.
+participate in determining activity allocation.
 
-It is a working hypothesis intended for:
+Evaluation may:
 
-- Discussion
-- Experimentation
-- AI Implementation
-- Validation
-- Refinement
+- Reinforce existing reactions
+- Generate new Tenbin
+- Allocate resources toward learning
+- Allocate resources toward action
+- Modify neural circuit weighting
 
 ---
 
-# Core Perspective
+### 4. Activity Allocation
 
-Humans are dynamic feedback systems.
+Activity Allocation is a functional parameter representing how strongly a neural circuit participates in ongoing processing.
 
-Life Maintenance, Ego, and Consciousness continuously evaluate the world and generate countless balances.
+It determines how limited cognitive resources are distributed toward:
 
-A balance represents:
+- Observation
+- Thinking
+- Learning
+- Emotion
+- Action
 
-- Degree of concern
-- Attention bias
-- Importance
-- Motivational tension
-
-Balances continuously fluctuate throughout life.
-
-Humans do not eliminate them.
-
-Humans continuously respond to them, learn from them, and change through them.
+The biological implementation remains unknown.
 
 ---
 
-# Primary Components (Ver.1.2)
+### 5. Seeds
 
-## 1. Neural Circuit Network
+Seeds are pieces of information identified as worth remembering.
 
-The fundamental structure through which humans experience the world.
+Seeds are learning targets rather than concerns.
 
-Neural circuits are continuously:
-
-- Created
-- Modified
-- Strengthened
-- Associated
-
-through experience and feedback.
-
-Learning is defined as:
-
-**Neural Circuit Addition and Modification**
+They may later influence memory, evaluation, and future Tenbin formation.
 
 ---
 
-## 2. Life Maintenance
+### 6. Thought
 
-A functional label for neural circuits related to:
+Thought is the content appearing within a cognitive screen or thought-space produced by feedback-loop processing.
+
+Thought may contain:
+
+- Sensory reconstruction
+- Language
+- Memory
+- Imagination
+- Emotion
+- Bodily sensation
+
+The contents appearing on this screen become inputs for subsequent feedback loops.
+
+---
+
+### 7. Emotion
+
+Emotion is produced as a result of evaluation.
+
+Emotion also becomes input for subsequent processing.
+
+Therefore emotion functions as both output and future input.
+
+---
+
+## Functional Labels
+
+### Life Maintenance Function
+
+A functional label attached to neural circuits related to:
 
 - Survival
 - Safety
-- Physical well-being
-- Rest
-- Nutrition
 - Recovery
-
----
-
-## 3. Ego
-
-A functional label for neural circuits related to:
-
-- Social identity
-- Belonging
-- Reputation
-- Status
-- Recognition
-- Self-image
-
----
-
-## 4. Consciousness
-
-A functional label for neural circuits related to:
-
-- Observation
-- Pattern discovery
-- Comparison
-- Abstraction
-- Understanding
-- Exploration
-- World-model expansion
-
-Consciousness is not the world model itself.
-
-It is the process that continuously expands and updates it.
-
----
-
-## 5. Countless Balances
-
-The central concept of Ver.1.2.
-
-A balance represents:
-
-- Concern
-- Importance
-- Attention bias
-- What currently matters
-
-Examples:
-
+- Health
 - Hunger
 - Fatigue
-- Curiosity
+- Pain
+
+Most processing occurs unconsciously.
+
+In dangerous situations it may trigger protective responses without conscious awareness.
+
+---
+
+### Ego Function
+
+A functional label attached to neural circuits related to:
+
+- Self identity
+- Personal history
+- Social belonging
+- Family
+- Group membership
+- Personal narrative
+
+Ego constructs and maintains what the model calls the Ego Story.
+
+Observation suggests that Ego evaluation is generally prioritized over Consciousness evaluation.
+
+---
+
+### Consciousness Function
+
+A functional label attached to neural circuits involved in:
+
+- Abstraction
+- Pattern recognition
+- Structural analysis
+- World-model construction
+- World-model updating
+
+Consciousness tends to evaluate situations using broader context beyond immediate self-interest.
+
+Observation suggests that wisdom, compassion, and strength (Riki) emerge from consciousness-oriented evaluation.
+
+---
+
+## Metacognition Hypothesis
+
+Current observation suggests that metacognition is not a separate neural circuit.
+
+Instead, metacognition appears to be a mode of feedback-loop operation.
+
+Metacognition involves:
+
+1. Increasing the influence of Consciousness evaluation.
+2. Re-evaluating thoughts, emotions, and reactions as inputs.
+3. Temporarily suspending Ego-driven conclusions.
+4. Observing cognitive structure rather than defending cognitive identity.
+
+This remains a working hypothesis.
+
+---
+
+## Awakening Hypothesis
+
+The model currently proposes two hypothetical stages.
+
+### First Stage
+
+The ability to intentionally increase Consciousness evaluation relative to Ego evaluation.
+
+This enables observation of thought and emotion without immediately identifying with them.
+
+### Second Stage
+
+Suppression and dissociation may leave incomplete reactions outside normal feedback-loop processing.
+
+The second stage is the hypothetical reintegration of those incomplete reactions into ongoing cognition.
+
+If correct, this would:
+
+- Expand perception
+- Recover previously unavailable sensations
+- Reduce defensive processing costs
+- Improve activity allocation efficiency
+
+This remains an observation-based hypothesis and has not been validated.
+
+---
+
+## Suppression and Dissociation
+
+Suppression and dissociation are interpreted as incomplete feedback loops.
+
+A concern may remain active while perception, emotion, or action becomes inaccessible.
+
+The underlying reaction is not completed and may later appear indirectly as:
+
 - Anxiety
-- Recognition seeking
-- Future aspirations
-- Desire to understand
+- Irritability
+- Avoidance
+- Unexplained emotional responses
 
-Humans possess countless balances simultaneously.
-
-Some are conscious.
-
-Many remain unconscious.
-
-Balances fluctuate rather than disappear.
+This is a working hypothesis derived from observation.
 
 ---
 
-## 6. Activity Allocation
+## AI Implementation
 
-Activity is finite.
-
-Humans cannot process everything simultaneously.
-
-Activity is allocated toward:
-
-- Balances
-- Thoughts
-- Actions
-- Observation
-- Neural circuit formation
-
-This finiteness explains:
-
-- Attention
-- Focus
-- Prioritization
-- Decision making
-
----
-
-## 7. Emotion
-
-Emotions are not primary causes.
-
-Emotions are notifications generated by balances.
-
-Examples include:
-
-- Anxiety
-- Anger
-- Sadness
-- Joy
-- Curiosity
-- Excitement
-
-Balance is primary.
-
-Emotion is the notification.
-
----
-
-# Attention and Perception
-
-Bosatsu Model proposes:
-
-Balance
-↓
-Attention
-↓
-Perception
-
-rather than:
-
-Perception
-↓
-Evaluation
-
-A strongly activated balance directs activity toward information relevant to its resolution.
-
-Example:
-
-When a person realizes they may have nowhere to sleep for the night,
-
-hotels, accommodations, information centers, and related resources suddenly become noticeable.
-
-Balances therefore influence perception itself.
-
-People do not perceive the same world.
-
-They perceive the world through different balances.
-
----
-
-# Unified Feedback Loop
-
-Countless Balances
-↓
-Activity Allocation
-↓
-Thought / Action
-↓
-Feedback
-↓
-Neural Circuit Addition & Modification
-↓
-Updated Balances
-
-Thinking, action, and learning are not separate systems.
-
-They are different manifestations of the same feedback loop.
-
----
-
-# Prediction
-
-Bosatsu Model does not currently treat prediction as a foundational concept.
-
-Humans may perform predictive processing through neural circuits.
-
-Examples include:
-
-- Estimating the path of a moving object
-- Anticipating conversation flow
-- Motor coordination
-
-However, Ver.1.2 focuses primarily on:
-
-- Balances
-- Activity Allocation
-- Feedback Loops
-- Neural Circuit Modification
-
-Prediction may be incorporated in future versions when necessary.
-
----
-
-# Observation Feedback Loop
-
-Bosatsu Model itself emerged through:
-
-Observation
-↓
-Pattern Discovery
-↓
-Abstraction
-↓
-Model Update
-↓
-Further Observation
-
-The model is therefore considered a product of an observation feedback loop.
-
----
-
-# What the Model Attempts to Explain
-
-The current model explores a unified structural explanation for:
-
-- Cognition
-- Attention
-- Emotion
-- Motivation
-- Learning
-- Identity
-- Personality
-- Trauma
-- Dissociation
-- Flow States
-- Wisdom
-- Adaptation
-- Human Behavior
-
----
-
-# AI Implementation
-
-One objective of Bosatsu Model is to explore whether a similar architecture can be implemented in:
+Bosatsu Model is intended not only as a framework for human understanding but also as a possible cognitive architecture for:
 
 - AI Agents
-- NPCs
 - Cognitive Simulations
-- Adaptive Systems
+- Physical AI Systems
 - Artificial Personalities
 
-The long-term goal is to investigate whether countless balances, finite activity allocation, and feedback-driven neural circuit modification can produce human-like adaptive behavior.
+One long-term objective is to determine whether the model can be implemented and experimentally validated through simulation.
 
 ---
 
-# Version
+## Important Notice
 
-Current Version:
+Bosatsu Model is a functional hypothesis.
 
-**Bosatsu Model v1.2 Working Hypothesis**
+It does not attempt to explain cognition through neurotransmitters, brain regions, predictive coding, or specific biological mechanisms.
 
----
+Such mechanisms may eventually be related to the model, but they are currently treated as separate research areas.
 
-# Core Statement
-
-Humans are dynamic feedback systems in which countless balances continuously fluctuate.
-
-Life Maintenance, Ego, and Consciousness generate balances that influence attention, perception, emotion, thought, learning, and action.
-
-Humans continuously regulate these balances, learn from them, and change through them throughout life.
+The concepts of Consciousness, Ego, Life Maintenance, Awakening, Suppression, Dissociation, and Metacognition should be understood as working hypotheses derived from observation.
 
 ---
 
-# License
+## Documentation
+
+### English
+
+- README_EN.md
+- docs/Bosatsu_Model_EN.md
+
+### Japanese
+
+- README_JA.md
+- docs/Bosatsu_Model_JA.md
+
+---
+
+## License
 
 MIT License
-
-Please retain attribution to the original Bosatsu Model project when possible.
