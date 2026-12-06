@@ -1,47 +1,59 @@
 # Bosatsu Model
 
-Bosatsu Model is an observation-based working hypothesis for understanding human cognition, emotion, learning, adaptation, identity, and intelligent behavior.
+Bosatsu Model is a working hypothesis and cognitive architecture proposal for understanding human cognition, adaptation, learning, emotion, identity, metacognition, and intelligent behavior.
 
-The model proposes that humans are dynamic feedback systems in which countless internal balances continuously fluctuate.
+Rather than starting from prediction, reward, or ideal states, Bosatsu Model proposes that cognition begins from Tenbin, representing things that matter, attract attention, or become concerns within an adaptive system.
 
-Bosatsu Model is not an established scientific theory.
-
-It is a working hypothesis intended for:
-
-- Discussion
-- Experimentation
-- Implementation
-- Validation
-- Refinement
-
-The project is based on:
-
-- Observation
-- Introspection
-- Meditation
-- Recursive analysis
-- AI-assisted model refinement
-
-<IMG SRC="images/balances.jpg" width=400>
-Created with Grok
+<IMG SRC="images/balances.jpg" WIDTH=400>
 
 ---
 
-## Core Concepts
+## Core Hypothesis
 
-The current model explores:
+Human cognition can be described as a feedback system composed of:
 
-- Neural Circuit Network
-- Life Maintenance Function
-- Ego Function
-- Consciousness Function
-- Countless Balances
+Tenbin (Concern / Degree of Interest)
+
+↓
+
+Evaluation
+
+↓
+
+Activity Allocation
+
+↓
+
+Thought / Emotion / Learning / Action
+
+↓
+
+Feedback
+
+↓
+
+Tenbin Update
+
+---
+
+## Current Focus (Ver.1.3)
+
+- Neural Circuits
+- Tenbin
+- Evaluation
 - Activity Allocation
-- Emotion as Notification
+- Memory
+- Seeds
+- Thought
+- Emotion
+- Metacognition
+- Ego Function
+- Ego Story
+- Consciousness Function
+- Life Maintenance Function
+- Suppression
+- Dissociation
 - Feedback Loops
-- Neural Circuit Modification
-- Ego Story Formation
-- World Model Formation
 
 ---
 
@@ -63,143 +75,14 @@ The current model explores:
 
 Current Version:
 
-**Bosatsu Model v1.2 Working Hypothesis**
-
-Status:
-
-- README ✅
-- Japanese Introduction ✅
-- English Introduction ✅
-- Japanese Specification ✅
-- English Specification ✅
-- Research Prompt ⏳
-- AI Implementation ⏳
+**Bosatsu Model Ver.1.3 Working Hypothesis**
 
 ---
 
-## Major Additions in Ver.1.2
+## Important Notice
 
-- Countless Balances hypothesis
-- Balance as an attention filter
-- Activity Allocation as a central mechanism
-- Emotion as notification
-- Learning and execution unification
-- Neural Circuit Addition and Modification
-- Life Maintenance / Ego / Consciousness as functional labels
-- Observation Feedback Loop hypothesis
-- Finite Activity hypothesis
-- Prediction de-emphasis
+Bosatsu Model is not an established scientific theory.
 
----
+The model is a working hypothesis derived from observation, introspection, meditation, recursive analysis, and conceptual modeling.
 
-## Core Loop
-
-Neural Circuit Network
-
-↓  
-
-Life Maintenance / Ego / Consciousness
-
-↓  
-
-Countless Balances
-
-↓  
-
-Activity Allocation
-
-↓  
-
-Thought / Action
-
-↓  
-
-Feedback
-
-↓  
-
-Neural Circuit Addition & Modification
-
-↓  
-
-Updated Balances
-
----
-
-## Project Goals
-
-### Human Understanding
-
-To provide a structural framework for understanding:
-
-- Cognition
-- Emotion
-- Motivation
-- Learning
-- Identity
-- Personality
-- Adaptation
-- Wisdom
-- Human Behavior
-
-### AI Implementation
-
-To explore whether similar architectures can be applied to:
-
-- AI Agents
-- NPCs
-- Cognitive Simulations
-- Adaptive Systems
-- Artificial Personalities
-
----
-
-## Origin
-
-Bosatsu Model originated through:
-
-- Observation
-- Introspection
-- Meditation
-- Recursive analysis
-- AI-assisted exploration
-
-The model itself is considered a product of an observation feedback loop.
-
-Observation
-
-↓
-
-Pattern Discovery
-
-↓
-
-Abstraction
-
-↓
-
-Model Update
-
-↓
-
-Further Observation
-
-The model remains open to revision, compression, extension, and refinement.
-
----
-
-## Core Statement
-
-Humans are dynamic feedback systems in which countless balances continuously fluctuate.
-
-Life Maintenance, Ego, and Consciousness generate balances that influence attention, perception, emotion, thought, learning, and action.
-
-Humans continuously regulate these balances, learn from them, and change through them throughout life.
-
----
-
-## License
-
-MIT License
-
-Please retain attribution to the original Bosatsu Model project when possible.
+The purpose of the model is discussion, implementation, simulation, validation, and refinement.
